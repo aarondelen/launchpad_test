@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+hubspot.config.yml
+*.log
