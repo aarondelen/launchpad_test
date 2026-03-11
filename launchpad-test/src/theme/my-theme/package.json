@@ -2,15 +2,20 @@
   "name": "cms-react-starter-theme",
   "version": "1.0.0",
   "description": "CMS React starter theme",
-  "scripts": {
-    "start": "hs-cms-dev-server .",
-    "deploy": "hs project upload"
-  },
+"scripts": {
+  "start": "hs-cms-dev-server .",
+  "deploy": "hs project upload",
+  "build:css": "npx @tailwindcss/cli -i ./styles/input.css -o ./styles/output.css",
+  "watch:css": "npx @tailwindcss/cli -i ./styles/input.css -o ./styles/output.css --watch",
+  "dev": "npm run watch:css"
+},
   "type": "module",
   "keywords": [],
   "dependencies": {
     "@hubspot/cms-components": "latest",
-    "react": "^18"
+    "@tailwindcss/cli": "^4.2.1",
+    "react": "^18",
+    "tailwindcss": "^4.2.1"
   },
   "devDependencies": {
     "@hubspot/cms-dev-server": "latest"
